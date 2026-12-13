@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BrownPad</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1116;
+        --card: #181b22;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; }
+    h2 { margin-top: 26px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    .meta { font-size: 0.85rem; margin-bottom: 20px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for BrownPad</h1>
+    <p class="meta"><strong>Developer:</strong> Browniq &nbsp;·&nbsp; <strong>Package:</strong> <code>com.browniq.brownpad</code> &nbsp;·&nbsp; <strong>Last Updated:</strong> December 13, 2026</p>
+
+    <p>BrownPad ("we", "our", or "us") is a digital notebook and study application for Android. This Privacy Policy explains how information is collected, used, and stored when you use BrownPad.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Account Information (Google Sign-In):</strong> When you sign in with Google via Firebase Authentication, we access your basic Google profile details—specifically your name, email address, profile photo URL, and Firebase User ID (UID)—to verify your account and display your profile inside the app.</li>
+      <li><strong>Diagnostics &amp; Usage Analytics:</strong> We use Firebase Analytics and Firebase Crashlytics to collect anonymous app usage events, device/OS metadata, crash stack traces, and error logs (associated with your Firebase UID) to diagnose crashes and improve stability.</li>
+      <li><strong>App Configuration &amp; Updates:</strong> We use Firebase Remote Config and Firebase Hosting to deliver app configuration flags and verified Over-the-Air (OTA) interface updates.</li>
+    </ul>
+
+    <h2>2. Notes, Drawings &amp; Local Storage</h2>
+    <ul>
+      <li>Your notebooks, folders, handwritten strokes, imported PDFs, and preferences are stored <strong>locally on your device</strong>. We do not upload your personal notebooks to our own cloud servers.</li>
+      <li>You can export, back up, or delete your local notes at any time from within the app or by clearing app storage / uninstalling BrownPad.</li>
+    </ul>
+
+    <h2>3. Optional Online &amp; Third-Party Features</h2>
+    <ul>
+      <li><strong>Handwriting Recognition:</strong> When you use handwriting-to-text, live script beautification, or math recognition while online, stroke coordinates may be sent to handwriting recognition services (such as Google Input Tools or on-device recognition APIs) solely to convert your strokes into text.</li>
+      <li><strong>Bring-Your-Own AI Provider:</strong> If you optionally configure an external AI key or endpoint (such as Google Gemini API, OpenAI-compatible APIs, or a local network server), your API key is saved locally on your device and requests are sent directly from your device to your chosen provider under their privacy policy.</li>
+      <li><strong>Embedded Study Player:</strong> If you load external links (such as YouTube or educational websites) in the floating study window, those third-party sites operate under their own privacy policies.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Security</h2>
+    <p>We do not sell, rent, or trade your personal information. Data is processed only by core infrastructure providers required to run the app (Google Firebase) or services you explicitly configure.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>BrownPad is not directed to children under 13 without parental consent, and we do not knowingly collect personal information from children under 13.</p>
+
+    <h2>6. Your Rights &amp; Data Deletion</h2>
+    <p>You may sign out of your Google account inside BrownPad at any time, clear local app data on your device, or contact us to request deletion of your authentication and diagnostic records.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have questions or privacy requests regarding BrownPad, contact us at <a href="mailto:browniq.apps@gmail.com">browniq.apps@gmail.com</a> or via <a href="https://github.com/browniq/brownpad/issues">github.com/browniq/brownpad/issues</a>.</p>
+  </main>
+</body>
+</html>

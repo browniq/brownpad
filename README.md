@@ -15,11 +15,46 @@
 ---
 
 ## Why BrownPad?
-- **Smooth Stylus Writing:** Fountain pen, ballpoint, pencil, brush, highlighter, wrist guard, palm filter, and hold-to-snap shapes.
-- **Scratch-to-Erase Anywhere:** Scribble over any ink, shape, or math answer to erase it naturally.
-- **Live Handwritten Math &amp; Graphs:** Write equations ending in `=` (including fractions and variables like `a = 2`, `b = 5a - 9 =`) to get instant handwritten answers, live sliders, and interactive graphs.
-- **Nested Folders &amp; PDF Annotation:** Organize subjects with color-coded subfolders, infinite canvases, or import any PDF to annotate.
-- **Built for Study:** Floating Picture-in-Picture study video player with live `[MM:SS]` timestamp stamping, Dark Mode, adaptive toolbar contrast, and a customizable Panel Editor.
+# BrownPad — Free Handwriting Notes, PDF Annotator & Math Studio for Android
+
+Most note-taking apps on Android lock the best tools behind monthly subscriptions, cap how many notebooks you can create, or save their coolest features for expensive tablets.
+
+I built **BrownPad** to fix that. It gives you every pro-level study and handwriting tool in one fast, lightweight, completely free Android app—**no subscriptions, no paywalls, and no notebook limits.**
+
+---
+
+## Everything You Get for Free
+
+### Handwritten Math Solver & Live 2D Graphing
+Write an equation ending with `=`—arithmetic, algebra, fractions, stacked math, or unit conversions—and BrownPad solves it right on the page in a handwritten style. You can even set variables (like $a = 2$, then $b = 5a - 9 =$) and drag sliders to watch your answers and graphs update live, or plot $y = f(x)$ curves with zoom, tracing, and key points.
+
+### Unlimited Notebooks, Folders & Infinite Canvas
+Create as many notebooks as you need, sort them into color-coded nested folders, star your favorites, and search across everything instantly. Flip through pages with a realistic 3D book page-curl effect, scroll vertically or horizontally, or switch to an endless infinite canvas for mind-mapping and rough work. Pick from **Ruled, Dot Grid, Squared Grid, Cornell, or Blank** layouts on **White, Cream, Yellow, or Dark** paper.
+
+### Natural Handwriting & Smart Cleanup
+Write comfortably with pressure- and speed-sensitive Fountain and Ballpoint pens, a stroke stabilizer, custom pen presets, and a Zoom Window that makes writing neat even with a finger or basic stylus. Made a mistake? Just scribble back and forth over any ink, shape, or text to erase it. You can also auto-beautify messy writing, convert handwriting to text, and turn on the lockable **Palm Guard** so your wrist never leaves stray marks.
+
+### PDF Import & Annotation
+Bring in your textbooks, lecture slides, or worksheets and write, highlight, and solve problems straight on top of them.
+
+### Smart Shapes & Full Color Wheel
+Sketch rough lines, arrows, circles, or boxes and let them snap into clean shapes—or drop in over 44 editable shapes for flowcharts and diagrams. Dial in exact shades with a rotatable pigment color wheel, eyedropper, and custom quick swatches.
+
+### Floating Study Player & Mini-Browser
+Keep a lecture video (online or downloaded, with speed controls and $\pm 10\text{s}$ skip) or a reference webpage open in a resizable floating window while you take notes—and drop clickable `[MM:SS]` timestamps straight onto your page.
+
+### Built-In AI Study Helper (Bring Your Own Key)
+Plug in your own AI API key or a private local model to read your handwritten pages, summarize notes, explain tricky topics, or generate flashcards right inside your notebook—no extra AI subscription required.
+
+### Your Notes, Your Way
+Switch between Light and Dark themes, customize your toolbar, and export anytime to **PNG, PDF, Markdown, or a full local backup file**. Your notes stay on your device.
+
+---
+
+## Screenshots
+<img width="2000" height="1200" alt="Screenshot_2026-12-13-20-32-33-19_6ea61ed21d5426d28a4c2cb7ddb16f20" src="https://github.com/user-attachments/assets/fb4d98a8-27ad-4a0b-ad5e-0b9f143f1178" />
+
+---
 
 ## How to Install
 1. Open the **[Latest Release](https://github.com/browniq/brownpad/releases/latest)** and download `BrownPad-v1.0.0.apk`.
